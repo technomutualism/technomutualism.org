@@ -2,7 +2,8 @@
 
 The website of **Technomutualism**: technology owned and run by the people who use it, with open rules nobody can quietly bend.
 
-Plain static HTML and CSS in [`site/`](site/). No build step, no JavaScript, no trackers, no third-party requests.
+Plain static HTML and CSS in [`site/`](site/). No build step, no JavaScript of our own, no cookies for tracking, no ads.
+One outside script: Cloudflare Web Analytics, which counts visits without cookies and without following anyone.
 The fonts (Bricolage Grotesque, Atkinson Hyperlegible) are self-hosted under the SIL Open Font License.
 
 ## Preview locally
